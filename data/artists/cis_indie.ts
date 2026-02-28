@@ -1,0 +1,33 @@
+
+import { ArtistDef } from '../../types';
+
+export const CIS_INDIE_ARTISTS: ArtistDef[] = [
+  { name: 'Дайте танк (!)', country: 'Россия', genres: 'Indie Rock, Garage Rock, Shy Punk, Saxophone, Storytelling', category: 'Rus Rock' },
+  { name: 'Буерак', country: 'Россия', genres: 'Post-Punk, Indie Pop, Ironic, Ust-Kamenogorsk, Lo-Fi', category: 'Indie/Alt' },
+  { name: 'Ploho', country: 'Россия', genres: 'Post-Punk, Cold Wave, Doomer, Siberian, Melancholic', category: 'Indie/Alt' },
+  { name: 'ssshhhiiittt!', country: 'Россия', genres: 'Emo, Garage Rock, Indie Rock, Raw, Teenage Angst', category: 'Indie/Alt' },
+  { name: 'Монеточка', country: 'Россия', genres: 'Pop Rock, Anti-Folk, Synth-Pop, Ironic, High Voice', category: 'Pop' },
+  { name: 'Гречка', country: 'Россия', genres: 'Indie Rock, Lo-Fi, Singer-Songwriter, Raw, Youth', category: 'Indie/Alt' },
+  { name: 'Пасош', country: 'Россия', genres: 'Punk, Emo, Garage Rock, Lo-Fi, Energetic', category: 'Rock/Metal' },
+  { name: 'Электрофорез', country: 'Россия', genres: 'Synth-Pop, Dark Wave, Decadent, Electronic', category: 'Electronic' },
+  { name: 'Перемотка', country: 'Россия', genres: 'Post-Punk, New Wave, Romantic, Melodic, Nostalgic', category: 'Indie/Alt' },
+  { name: 'Комсомольск', country: 'Россия', genres: 'Indie Pop, Retrowave, Ironic, Female Vocals, Memes', category: 'Indie/Alt' },
+  { name: 'The Hatters', country: 'Россия', genres: 'Russian Gypsy Folk Rock, Ska, Hardcore, Accordion, Violin', category: 'Folk/Ethnic' },
+  { name: 'Аффинаж', country: 'Россия', genres: 'Noir Chanson, Art Rock, Accordion, Trombone, Dark Folk', category: 'Indie/Alt' },
+  { name: 'СБПЧ', country: 'Россия', genres: 'IDM, Indie Pop, Abstract Hip-Hop, Electronic, Groovy', category: 'Electronic' },
+  { name: 'RSAC', country: 'Россия', genres: 'Indie Pop, Electronic, NBA, Catchy', category: 'Pop' },
+  { name: 'Хадн Дадн', country: 'Россия', genres: 'Ryazan Soul, Experimental Pop, Synth-Pop, Quirky', category: 'Indie/Alt' },
+  { name: 'Свидание', country: 'Россия', genres: 'Indie Pop, Romantic, Slow, Smooth Vocals', category: 'Indie/Alt' },
+  { name: 'Дурной Вкус', country: 'Россия', genres: 'Post-Punk, Synth-Pop, Lo-Fi, Plastic Boy', category: 'Indie/Alt' },
+  { name: 'Chernikovskaya Hata', country: 'Россия', genres: 'Post-Punk, Synthwave, 80s Covers, Doomer', category: 'Electronic' },
+  { name: 'Kedr Livanskiy', country: 'Россия', genres: 'Electronic, Lo-Fi House, Techno, Ethereal', category: 'Electronic' },
+  { name: 'Motorama', country: 'Россия', genres: 'Post-Punk, Indie Rock, New Wave, English Lyrics', category: 'Indie/Alt' },
+  { name: 'Human Tetris', country: 'Россия', genres: 'Post-Punk, Indie Rock, Melancholic, Moscow', category: 'Indie/Alt' },
+  { name: 'Pompeya', country: 'Россия', genres: 'Indie Pop, New Wave, Disco, Funk', category: 'Indie/Alt' },
+  { name: 'Tesla Boy', country: 'Россия', genres: 'Synth-Pop, Nu-Disco, Electronic, Stylish', category: 'Electronic' },
+  { name: 'Mujuice', country: 'Россия', genres: 'Electronic, IDM, Acid, Indie Pop', category: 'Electronic' },
+  { name: 'Увула', country: 'Россия', genres: 'Dream Pop, Shoegaze, Indie Rock, Lo-Fi', category: 'Indie/Alt' },
+  { name: 'Деревянные киты', country: 'Россия', genres: 'Shoegaze, Dream Pop, Ethereal, Murmansk', category: 'Indie/Alt' },
+  { name: 'Антоха МС', country: 'Россия', genres: 'Hip-Hop, Reggae, Funk, Trumpet, Positive', category: 'Rap/Hip-Hop' },
+  { name: 'Laud', country: 'Россия', genres: 'House, Hip-House, Cream Soda related', category: 'Electronic' },
+];

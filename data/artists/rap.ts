@@ -1,0 +1,47 @@
+
+import { ArtistDef } from '../../types';
+
+export const HIPHOP_RAP_ARTISTS: ArtistDef[] = [
+  // --- LEGENDS ---
+  { name: 'Eminem', country: 'США', genres: 'Hip-Hop, Rap God, Fast Flow, Controversial, Storytelling, Horrorcore', category: 'Rap/Hip-Hop' },
+  { name: '2Pac', country: 'США', genres: 'West Coast Hip-Hop, G-Funk, Gangsta Rap, Poetic, Conscious', category: 'Rap/Hip-Hop' },
+  { name: 'The Notorious B.I.G.', country: 'США', genres: 'East Coast Hip-Hop, Gangsta Rap, Flow, Storytelling', category: 'Rap/Hip-Hop' },
+  { name: 'Dr. Dre', country: 'США', genres: 'G-Funk, West Coast Hip-Hop, Producer, Gangsta Rap', category: 'Rap/Hip-Hop' },
+  { name: 'Snoop Dogg', country: 'США', genres: 'G-Funk, West Coast Hip-Hop, Laid Back, Reggae', category: 'Rap/Hip-Hop' },
+  { name: 'Jay-Z', country: 'США', genres: 'Hip-Hop, East Coast, Business, Flow', category: 'Rap/Hip-Hop' },
+  { name: 'Nas', country: 'США', genres: 'Hip-Hop, East Coast, Conscious, Lyricism, Jazz Rap', category: 'Rap/Hip-Hop' },
+  { name: '50 Cent', country: 'США', genres: 'Gangsta Rap, East Coast, Club Banger, Hook', category: 'Rap/Hip-Hop' },
+  { name: 'Wu-Tang Clan', country: 'США', genres: 'Hardcore Hip-Hop, East Coast, Kung Fu, Gritty', category: 'Rap/Hip-Hop' },
+  { name: 'Outkast', country: 'США', genres: 'Southern Hip-Hop, Funk, Experimental, Andre 3000', category: 'Rap/Hip-Hop' },
+
+  // --- MODERN GIANTS ---
+  { name: 'Kanye West', country: 'США', genres: 'Hip-Hop, Gospel, Experimental, Soul Sample, Industrial, Autotune', category: 'Rap/Hip-Hop' },
+  { name: 'Drake', country: 'Канада', genres: 'Hip-Hop, R&B, Pop Rap, Dancehall, Trap, Melodic', category: 'Rap/Hip-Hop' },
+  { name: 'Kendrick Lamar', country: 'США', genres: 'Hip-Hop, Conscious Rap, Jazz Rap, Storytelling, Voices, West Coast', category: 'Rap/Hip-Hop' },
+  { name: 'J. Cole', country: 'США', genres: 'Hip-Hop, Conscious Rap, Storytelling, Lyrical', category: 'Rap/Hip-Hop' },
+  { name: 'Travis Scott', country: 'США', genres: 'Trap, Psychedelic Rap, Autotune, Atmospheric, Ad-libs, Rage', category: 'Rap/Hip-Hop' },
+  { name: 'Future', country: 'США', genres: 'Trap, Mumble Rap, Autotune, Toxic King', category: 'Rap/Hip-Hop' },
+  { name: 'Nicki Minaj', country: 'Тринидад', genres: 'Hip-Hop, Pop Rap, Alter Egos, Fast Flow, Queen', category: 'Rap/Hip-Hop' },
+  { name: 'Cardi B', country: 'США', genres: 'Hip-Hop, Trap, Aggressive, Latin influence', category: 'Rap/Hip-Hop' },
+  { name: 'Post Malone', country: 'США', genres: 'Hip-Hop, Pop, Rock, Trap, Melodic, Vibrato', category: 'Rap/Hip-Hop' },
+  { name: 'The Kid LAROI', country: 'Австралия', genres: 'Emo Rap, Pop Rap, Melodic', category: 'Rap/Hip-Hop' },
+  { name: 'Juice WRLD', country: 'США', genres: 'Emo Rap, SoundCloud Rap, Melodic, Freestyle', category: 'Rap/Hip-Hop' },
+  { name: 'XXXTentacion', country: 'США', genres: 'Emo Rap, Trap, Lo-Fi, Screamo, Versatile, Acoustic', category: 'Rap/Hip-Hop' },
+  { name: 'Lil Peep', country: 'США', genres: 'Emo Rap, Trap, Grunge, Lo-Fi', category: 'Rap/Hip-Hop' },
+  { name: 'Lil Uzi Vert', country: 'США', genres: 'Emo Rap, Trap, Punk Rap, Melodic, Anime', category: 'Rap/Hip-Hop' },
+  { name: 'Playboi Carti', country: 'США', genres: 'Trap, Mumble Rap, Baby Voice, Rage, Experimental, Vampire', category: 'Rap/Hip-Hop' },
+  { name: 'Yeat', country: 'США', genres: 'Rage, Trap, Mumble, Bells, Syntax', category: 'Rap/Hip-Hop' },
+  { name: '21 Savage', country: 'Великобритания', genres: 'Trap, Gangsta Rap, Monotone, Dark, ASMR Rap', category: 'Rap/Hip-Hop' },
+  { name: 'Migos', country: 'США', genres: 'Trap, Triplets Flow, Ad-libs', category: 'Rap/Hip-Hop' },
+  { name: 'Young Thug', country: 'США', genres: 'Trap, Experimental, Melodic, Slime', category: 'Rap/Hip-Hop' },
+  { name: 'Tyler, The Creator', country: 'США', genres: 'Hip-Hop, Neo-Soul, Alternative, Experimental, Low Voice', category: 'Rap/Hip-Hop' },
+  { name: 'A$AP Rocky', country: 'США', genres: 'Hip-Hop, Cloud Rap, Psychedelic, Fashion', category: 'Rap/Hip-Hop' },
+  { name: 'Lil Wayne', country: 'США', genres: 'Hip-Hop, Trap, Wordplay, Auto-Tune, Martian', category: 'Rap/Hip-Hop' },
+  { name: 'Pop Smoke', country: 'США', genres: 'Drill, Trap, Deep Voice, Woo', category: 'Rap/Hip-Hop' },
+  { name: 'Central Cee', country: 'Великобритания', genres: 'UK Drill, Hip-Hop, Melodic Drill', category: 'Rap/Hip-Hop' },
+  { name: 'Stormzy', country: 'Великобритания', genres: 'Grime, Hip-Hop, Gospel', category: 'Rap/Hip-Hop' },
+  { name: 'Skepta', country: 'Великобритания', genres: 'Grime, Hip-Hop, Electronic', category: 'Rap/Hip-Hop' },
+  { name: 'NF', country: 'США', genres: 'Hip-Hop, Cinematic, Emotional, Fast Flow, No Swearing', category: 'Rap/Hip-Hop' },
+  { name: 'Logic', country: 'США', genres: 'Hip-Hop, Fast Flow, Lyrical, Boom Bap', category: 'Rap/Hip-Hop' },
+  { name: 'Machine Gun Kelly (Rap)', country: 'США', genres: 'Hip-Hop, Fast Rap, Midwest', category: 'Rap/Hip-Hop' },
+];

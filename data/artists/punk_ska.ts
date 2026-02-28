@@ -1,0 +1,66 @@
+
+import { ArtistDef } from '../../types';
+
+export const PUNK_SKA_ARTISTS: ArtistDef[] = [
+  // --- CLASSIC PUNK (70s) ---
+  { name: 'Ramones', country: 'США', genres: 'Punk Rock, Fast, Simple, 3 Chords, Blitzkrieg Bop', category: 'Rock/Metal' },
+  { name: 'Sex Pistols', country: 'Великобритания', genres: 'Punk Rock, Anarchy, Raw, Rotten Vocals, Rebellious', category: 'Rock/Metal' },
+  { name: 'The Clash', country: 'Великобритания', genres: 'Punk Rock, Reggae, Ska, Political, London Calling', category: 'Rock/Metal' },
+  { name: 'The Damned', country: 'Великобритания', genres: 'Punk Rock, Gothic Rock, Fast, Vampire', category: 'Rock/Metal' },
+  { name: 'Buzzcocks', country: 'Великобритания', genres: 'Pop Punk, Punk Rock, Melodic, Fast', category: 'Rock/Metal' },
+  { name: 'Dead Kennedys', country: 'США', genres: 'Hardcore Punk, Satire, Surf Rock influence, Political, Vibrato', category: 'Rock/Metal' },
+  { name: 'Black Flag', country: 'США', genres: 'Hardcore Punk, Sludge (later), Aggressive, Rollins', category: 'Rock/Metal' },
+  { name: 'Minor Threat', country: 'США', genres: 'Hardcore Punk, Straight Edge, Fast, Aggressive', category: 'Rock/Metal' },
+  { name: 'Bad Brains', country: 'США', genres: 'Hardcore Punk, Reggae, Rastafari, Fast, Technical', category: 'Rock/Metal' },
+  { name: 'Misfits', country: 'США', genres: 'Horror Punk, Punk Rock, Melodic, Danzig, Whoa-oh', category: 'Rock/Metal' },
+  { name: 'Iggy Pop (The Stooges)', country: 'США', genres: 'Proto-Punk, Garage Rock, Raw, Wild, Godfather of Punk', category: 'Rock/Metal' },
+  { name: 'New York Dolls', country: 'США', genres: 'Proto-Punk, Glam Punk, Rock and Roll, Sleaze', category: 'Rock/Metal' },
+  { name: 'Patti Smith', country: 'США', genres: 'Punk Rock, Art Rock, Poetry, Spoken Word', category: 'Rock/Metal' },
+  
+  // --- SKA / SKA-PUNK ---
+  { name: 'Sublime', country: 'США', genres: 'Ska Punk, Reggae Rock, Dub, Hip-Hop, Acoustic, Chill', category: 'Rock/Metal' },
+  { name: 'No Doubt', country: 'США', genres: 'Ska Punk, Pop Rock, New Wave, Gwen Stefani', category: 'Pop' },
+  { name: 'The Mighty Mighty Bosstones', country: 'США', genres: 'Ska Core, Brass Section, Gravelly Voice, Energetic', category: 'Rock/Metal' },
+  { name: 'Reel Big Fish', country: 'США', genres: 'Ska Punk, Third Wave Ska, Horns, Humor, Cover Songs', category: 'Rock/Metal' },
+  { name: 'Goldfinger', country: 'США', genres: 'Ska Punk, Pop Punk, Superman, Tony Hawk Pro Skater', category: 'Rock/Metal' },
+  { name: 'Less Than Jake', country: 'США', genres: 'Ska Punk, Pop Punk, Horns, Fast', category: 'Rock/Metal' },
+  { name: 'Streetlight Manifesto', country: 'США', genres: 'Ska Punk, Technical, Fast Horns, Complex Structure', category: 'Rock/Metal' },
+  { name: 'Operation Ivy', country: 'США', genres: 'Ska Punk, Hardcore, Raw, Energy', category: 'Rock/Metal' },
+  { name: 'Rancid', country: 'США', genres: 'Punk Rock, Ska Punk, Bass Solos, Gritty Vocals', category: 'Rock/Metal' },
+  { name: 'The Specials', country: 'Великобритания', genres: '2-Tone Ska, Reggae, New Wave, Gang Vocals', category: 'Rock/Metal' },
+  { name: 'Madness', country: 'Великобритания', genres: '2-Tone Ska, Pop, Nutty Sound, Saxophone', category: 'Pop' },
+  
+  // --- POP PUNK / SKATE PUNK (90s-00s) ---
+  { name: 'Green Day', country: 'США', genres: 'Punk Rock, Pop Punk, Alternative, Political, Opera', category: 'Rock/Metal' },
+  { name: 'Blink-182', country: 'США', genres: 'Pop Punk, Skate Punk, Bathroom Humor, Dual Vocals', category: 'Rock/Metal' },
+  { name: 'The Offspring', country: 'США', genres: 'Punk Rock, Skate Punk, Pop Punk, Fast, High Energy', category: 'Rock/Metal' },
+  { name: 'Sum 41', country: 'Канада', genres: 'Pop Punk, Heavy Metal influence, Rap Rock, Skate Punk', category: 'Rock/Metal' },
+  { name: 'NOFX', country: 'США', genres: 'Skate Punk, Melodic Hardcore, Humor, Fast, Technical', category: 'Rock/Metal' },
+  { name: 'Bad Religion', country: 'США', genres: 'Melodic Hardcore, Punk Rock, Intellectual Lyrics, Harmonies', category: 'Rock/Metal' },
+  { name: 'Pennywise', country: 'США', genres: 'Skate Punk, Melodic Hardcore, Anthem, Bro Hymn', category: 'Rock/Metal' },
+  { name: 'Lagwagon', country: 'США', genres: 'Skate Punk, Melodic Hardcore, Technical', category: 'Rock/Metal' },
+  { name: 'Millencolin', country: 'Швеция', genres: 'Skate Punk, Punk Rock, Melodic', category: 'Rock/Metal' },
+  { name: 'Descendents', country: 'США', genres: 'Punk Rock, Pop Punk, Melodic Hardcore, Nerd Punk', category: 'Rock/Metal' },
+  { name: 'Alkaline Trio', country: 'США', genres: 'Punk Rock, Emo, Goth Punk, Dark', category: 'Rock/Metal' },
+  { name: 'Yellowcard', country: 'США', genres: 'Pop Punk, Violin, Melodic, Ocean Avenue', category: 'Rock/Metal' },
+  { name: 'New Found Glory', country: 'США', genres: 'Pop Punk, Easycore, Breakdowns', category: 'Rock/Metal' },
+  { name: 'Good Charlotte', country: 'США', genres: 'Pop Punk, Alternative Rock, Anthem', category: 'Rock/Metal' },
+  { name: 'Simple Plan', country: 'Канада', genres: 'Pop Punk, Emo, Teen Angst, Whiny', category: 'Rock/Metal' },
+  { name: 'Avril Lavigne', country: 'Канада', genres: 'Pop Punk, Pop Rock, Skater Boy, Teen Pop', category: 'Pop' },
+  { name: 'Machine Gun Kelly (Pop Punk)', country: 'США', genres: 'Pop Punk, Alternative, Travis Barker Drums', category: 'Rock/Metal' },
+  { name: 'YUNGBLUD', country: 'Великобритания', genres: 'Alternative Rock, Pop Punk, Hip-Hop influence, British Accent', category: 'Rock/Metal' },
+  
+  // --- POST-HARDCORE / EMO ---
+  { name: 'Fugazi', country: 'США', genres: 'Post-Hardcore, DIY, Experimental, Dub influence', category: 'Rock/Metal' },
+  { name: 'At The Drive-In', country: 'США', genres: 'Post-Hardcore, Art Punk, Energetic, Abstract', category: 'Rock/Metal' },
+  { name: 'Refused', country: 'Швеция', genres: 'Hardcore Punk, Post-Hardcore, Electronic, Political', category: 'Rock/Metal' },
+  { name: 'My Chemical Romance', country: 'США', genres: 'Emo, Pop Punk, Theatrical, Rock Opera, Queen influence', category: 'Rock/Metal' },
+  { name: 'The Used', country: 'США', genres: 'Post-Hardcore, Emo, Screamo, Raw', category: 'Rock/Metal' },
+  { name: 'Taking Back Sunday', country: 'США', genres: 'Emo, Post-Hardcore, Dual Vocals, Call and Response', category: 'Rock/Metal' },
+  { name: 'Fall Out Boy', country: 'США', genres: 'Pop Punk, Emo, Soulful Vocals, Arena Rock', category: 'Rock/Metal' },
+  { name: 'Panic! At The Disco', country: 'США', genres: 'Pop Rock, Baroque Pop, Emo, Theatrical, Vaudeville', category: 'Pop' },
+  { name: 'Paramore', country: 'США', genres: 'Pop Punk, Emo, Alternative Rock, Female Vocals, Power', category: 'Rock/Metal' },
+  { name: 'A Day To Remember', country: 'США', genres: 'Metalcore, Pop Punk, Easycore, Heavy/Catchy', category: 'Rock/Metal' },
+  { name: 'Pierce The Veil', country: 'США', genres: 'Post-Hardcore, Experimental, High Vocals, Mexican influence', category: 'Rock/Metal' },
+  { name: 'Sleeping With Sirens', country: 'США', genres: 'Post-Hardcore, Pop Punk, High Vocals', category: 'Rock/Metal' },
+];

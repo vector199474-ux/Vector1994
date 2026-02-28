@@ -1,0 +1,58 @@
+
+import { ArtistDef } from '../../types';
+
+export const JAZZ_SOUL_ARTISTS: ArtistDef[] = [
+  // --- JAZZ LEGENDS ---
+  { name: 'Louis Armstrong', country: 'США', genres: 'Jazz, Dixieland, Swing, Trumpet, Gravelly Voice, Scat', category: 'Jazz/Soul' },
+  { name: 'Miles Davis', country: 'США', genres: 'Cool Jazz, Hard Bop, Fusion, Trumpet, Modal Jazz', category: 'Jazz/Soul' },
+  { name: 'John Coltrane', country: 'США', genres: 'Hard Bop, Free Jazz, Spiritual Jazz, Saxophone', category: 'Jazz/Soul' },
+  { name: 'Charlie Parker', country: 'США', genres: 'Bebop, Jazz, Saxophone, Virtuoso', category: 'Jazz/Soul' },
+  { name: 'Duke Ellington', country: 'США', genres: 'Swing, Big Band, Jazz Orchestra, Piano', category: 'Jazz/Soul' },
+  { name: 'Ella Fitzgerald', country: 'США', genres: 'Jazz, Swing, Scat Singing, Vocal Jazz, First Lady of Song', category: 'Jazz/Soul' },
+  { name: 'Billie Holiday', country: 'США', genres: 'Jazz, Blues, Vocal Jazz, Emotive, Unique Phrasing', category: 'Jazz/Soul' },
+  { name: 'Sarah Vaughan', country: 'США', genres: 'Jazz, Bop, Cool Jazz, Operatic Range', category: 'Jazz/Soul' },
+  { name: 'Chet Baker', country: 'США', genres: 'Cool Jazz, West Coast Jazz, Trumpet, Soft Vocals', category: 'Jazz/Soul' },
+  { name: 'Nina Simone', country: 'США', genres: 'Jazz, Soul, R&B, Classical Piano, Civil Rights, Contralto', category: 'Jazz/Soul' },
+  { name: 'Thelonious Monk', country: 'США', genres: 'Bebop, Jazz Piano, Dissonance, Percussive', category: 'Jazz/Soul' },
+  { name: 'Dave Brubeck', country: 'США', genres: 'Cool Jazz, West Coast Jazz, Odd Time Signatures', category: 'Jazz/Soul' },
+  { name: 'Herbie Hancock', country: 'США', genres: 'Jazz Fusion, Post-Bop, Funk, Synthesizer', category: 'Jazz/Soul' },
+  { name: 'Chick Corea', country: 'США', genres: 'Jazz Fusion, Latin Jazz, Post-Bop', category: 'Jazz/Soul' },
+  { name: 'Charles Mingus', country: 'США', genres: 'Hard Bop, Avant-Garde Jazz, Double Bass', category: 'Jazz/Soul' },
+  { name: 'Nat King Cole', country: 'США', genres: 'Vocal Jazz, Swing, Traditional Pop, Crooner, Piano', category: 'Jazz/Soul' },
+  { name: 'Frank Sinatra', country: 'США', genres: 'Traditional Pop, Swing, Jazz, Big Band, Crooner', category: 'Jazz/Soul' },
+  { name: 'Dean Martin', country: 'США', genres: 'Traditional Pop, Swing, Crooner, Relaxed', category: 'Jazz/Soul' },
+  { name: 'Tony Bennett', country: 'США', genres: 'Traditional Pop, Jazz, Show Tunes', category: 'Jazz/Soul' },
+
+  // --- BLUES ---
+  { name: 'B.B. King', country: 'США', genres: 'Blues, Electric Blues, Guitar Solo, Vibrato, Lucille', category: 'Jazz/Soul' },
+  { name: 'Muddy Waters', country: 'США', genres: 'Chicago Blues, Delta Blues, Slide Guitar', category: 'Jazz/Soul' },
+  { name: 'Robert Johnson', country: 'США', genres: 'Delta Blues, Acoustic Blues, Slide Guitar, Legend', category: 'Jazz/Soul' },
+  { name: 'Howlin\' Wolf', country: 'США', genres: 'Chicago Blues, Electric Blues, Gravelly Voice', category: 'Jazz/Soul' },
+  { name: 'John Lee Hooker', country: 'США', genres: 'Detroit Blues, Boogie, Electric Blues', category: 'Jazz/Soul' },
+  { name: 'Etta James', country: 'США', genres: 'Blues, R&B, Soul, Gospel, Powerful Vocals', category: 'Jazz/Soul' },
+  { name: 'Stevie Ray Vaughan', country: 'США', genres: 'Texas Blues, Blues Rock, Guitar Virtuoso', category: 'Jazz/Soul' },
+  { name: 'Gary Moore', country: 'Великобритания', genres: 'Blues Rock, Hard Rock, Emotional Guitar', category: 'Jazz/Soul' },
+  { name: 'Eric Clapton', country: 'Великобритания', genres: 'Blues Rock, Rock, Slowhand', category: 'Jazz/Soul' },
+  { name: 'Joe Bonamassa', country: 'США', genres: 'Blues Rock, Guitar Virtuoso', category: 'Jazz/Soul' },
+
+  // --- SOUL / R&B / FUNK ---
+  { name: 'Aretha Franklin', country: 'США', genres: 'Soul, R&B, Gospel, Queen of Soul, Powerful', category: 'Jazz/Soul' },
+  { name: 'Ray Charles', country: 'США', genres: 'Soul, R&B, Blues, Gospel, Piano', category: 'Jazz/Soul' },
+  { name: 'James Brown', country: 'США', genres: 'Funk, Soul, R&B, Godfather of Soul, Energetic', category: 'Jazz/Soul' },
+  { name: 'Stevie Wonder', country: 'США', genres: 'Soul, R&B, Funk, Pop, Harmonica, Keyboards', category: 'Jazz/Soul' },
+  { name: 'Marvin Gaye', country: 'США', genres: 'Soul, R&B, Smooth, Motown, Social Commentary', category: 'Jazz/Soul' },
+  { name: 'Otis Redding', country: 'США', genres: 'Soul, R&B, Stax, Gritty Vocals', category: 'Jazz/Soul' },
+  { name: 'Sam Cooke', country: 'США', genres: 'Soul, Gospel, R&B, King of Soul', category: 'Jazz/Soul' },
+  { name: 'Al Green', country: 'США', genres: 'Soul, R&B, Gospel, Falsetto, Smooth', category: 'Jazz/Soul' },
+  { name: 'Prince', country: 'США', genres: 'Funk, R&B, Rock, Minneapolis Sound, Falsetto', category: 'Jazz/Soul' },
+  { name: 'Earth, Wind & Fire', country: 'США', genres: 'Funk, R&B, Soul, Disco, Horns', category: 'Jazz/Soul' },
+  { name: 'Sade', country: 'Великобритания', genres: 'Smooth Jazz, Soul, Sophisti-Pop, Quiet Storm', category: 'Jazz/Soul' },
+  { name: 'Amy Winehouse', country: 'Великобритания', genres: 'Soul, R&B, Jazz Revival, Doo-Wop, Contralto', category: 'Jazz/Soul' },
+  { name: 'Norah Jones', country: 'США', genres: 'Jazz Pop, Folk Jazz, Country, Piano', category: 'Jazz/Soul' },
+  { name: 'Alicia Keys', country: 'США', genres: 'R&B, Soul, Pop, Piano, New York', category: 'Jazz/Soul' },
+  { name: 'John Legend', country: 'США', genres: 'R&B, Soul, Pop, Piano, Ballad', category: 'Jazz/Soul' },
+  { name: 'Michael Kiwanuka', country: 'Великобритания', genres: 'Indie Soul, Folk Rock, Psychedelic Soul', category: 'Jazz/Soul' },
+  { name: 'Leon Bridges', country: 'США', genres: 'Soul, R&B, Gospel, Retro Style', category: 'Jazz/Soul' },
+  { name: 'Silk Sonic', country: 'США', genres: 'R&B, Soul, Funk, 70s Revival, Smooth', category: 'Jazz/Soul' },
+  { name: 'Thundercat', country: 'США', genres: 'Funk, R&B, Jazz Fusion, Bass Virtuoso', category: 'Jazz/Soul' },
+];

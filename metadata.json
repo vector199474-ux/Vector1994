@@ -1,0 +1,7 @@
+{
+  "name": "Тесты: beta Suno Genius Architect тесты",
+  "description": "Генератор промптов и текстов песен для Suno AI v5 на базе Gemini 3.1 Pro. Создавайте структурированные хиты с идеальными тегами стилей.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
